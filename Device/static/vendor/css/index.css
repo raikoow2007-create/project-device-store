@@ -1,0 +1,617 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000000;
+            color: #fff;
+        }
+
+        .top-banner {
+            background-color: #2a2d3a;
+            padding: 12px 0;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .top-banner a {
+            color: #ff9800;
+            text-decoration: none;
+            margin-left: 10px;
+            font-weight: bold;
+        }
+
+        .top-banner .highlight {
+            color: #ff9800;
+            font-weight: bold;
+        }
+
+        header {
+            background-color: #000;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #222;
+        }
+        
+        .user-actions a {
+            color: white;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+        .logo-text {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        nav a:hover {
+            color: #ff8c00;
+        }
+
+        nav a.active {
+            color: #fff;
+        }
+
+        nav a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: #ff6b35;
+        }
+
+        .products-link {
+            position: relative;
+        }
+
+        .new-badge {
+            background-color: #00c853;
+            color: #000;
+            font-size: 9px;
+            padding: 2px 6px;
+            border-radius: 3px;
+            position: absolute;
+            top: -8px;
+            right: -25px;
+            font-weight: bold;
+        }
+
+        .user-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .login-btn {
+            background-color: #ff8c00;
+            color: #000;
+            padding: 8px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .login-btn:hover {
+            background-color: #ffffff;
+        }
+
+        .hero {
+            position: relative;
+            height: 500px;
+            background-image: url('https://www.wlmouse.com/cdn/shop/files/huan-mouse-banner.jpg?v=1764643913&width=1984');
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+            border: 2px solid #000000;
+            border-radius: 8px;
+            margin: 20px 50px;
+        }
+
+        .hero-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.9;
+        }
+
+        .product-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 40px 50px;
+        }
+
+        .product-card {
+            background-image: url('https://www.wlmouse.com/cdn/shop/files/skates.jpg?v=1731999442&width=1536');
+            background-size: cover;
+            background-position: center;
+            background-color: #000000;
+            border-radius: 20px;
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.3s;
+            text-decoration: none;
+            color: inherit;
+            cursor: pointer;
+        }
+
+        .product-card2 {
+            background-image: url('https://www.wlmouse.com/cdn/shop/files/grip-tape.jpg?v=1731999148&width=1536');
+            background-size: cover;
+            background-position: center;
+            background-color: #000000;
+            border-radius: 20px;
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.3s;
+        }
+        .product-card2:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-info h3 {
+            color: #000;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        .product-info2 h3 {
+            color: #000;
+            font-size: 32px;
+            margin-bottom: 20px;
+            margin-left: 25rem;
+        }
+        .shop-btn {
+            background-color: #fff;
+            color: #000;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .shop-btn:hover {
+            background-color: #e0e0e0;
+        }
+        .shop-btn2 {
+            background-color: #fff;
+            color: #000;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-left: 27rem;
+        }
+        .shop-btn2:hover {
+            background-color: #e0e0e0;
+        }
+
+        .product-image {
+            width: 200px;
+            height: auto;
+        }
+
+            .video-section {
+                margin: 40px 50px;
+                border-radius: 8px;
+                overflow: hidden;
+                position: relative;
+                height: 600px;
+                background-image: url('https://www.wlmouse.com/cdn/shop/files/preview_images/1b7155aff7e340cf83c6d6a7a05df712.thumbnail.0000000000.jpg?v=1751083011&width=1530');
+                background-size: cover;
+                background-position: center;
+            }
+
+        .video-container {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .play-button {
+            width: 80px;
+            height: 80px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .play-button:hover {
+            transform: scale(1.1);
+        }
+
+        .play-icon {
+            width: 0;
+            height: 0;
+            border-left: 25px solid #000;
+            border-top: 15px solid transparent;
+            border-bottom: 15px solid transparent;
+            margin-left: 5px;
+        }
+
+        .newsletter {
+            background-color: #000;
+            text-align: center;
+            padding: 60px 50px;
+        }
+
+        .newsletter h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 30px 0 0 30px;
+            font-size: 16px;
+        }
+
+        .subscribe-btn {
+            background-color: #ff9800;
+            color: #fff;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 0 30px 30px 0;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .subscribe-btn:hover {
+            background-color: #f57c00;
+        }
+
+        footer {
+            background-color: #000;
+            padding: 50px;
+            margin-top: 80px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-section h3 {
+            font-size: 14px;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-section ul li a {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-section ul li a:hover {
+            color: #fff;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .footer-contact {
+            font-size: 14px;
+            color: #aaa;
+            line-height: 1.8;
+        }
+
+        .footer-contact i {
+            margin-right: 8px;
+        }
+                .checkbox-group {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+            font-size: 13px;
+            color: #aaa;
+        }
+
+        .checkbox-group input {
+            margin-right: 8px;
+        }
+
+        .checkbox-group a {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-icons i {
+            font-size: 20px;
+            color: #fff;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .social-icons i:hover {
+            color: #ff8c00;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            margin-top: 30px;
+            border-top: 1px solid #333;
+            color: #888;
+            font-size: 13px;
+        }
+        
+        .privacy-banner {
+            background-color: #fff;
+            color: #000;
+            padding: 20px;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            max-width: 500px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .privacy-banner h4 {
+            margin-bottom: 10px;
+        }
+
+        .privacy-banner p {
+            font-size: 14px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .privacy-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+        }
+
+        .privacy-btn {
+            padding: 8px 20px;
+            border: 1px solid #000;
+            background-color: #fff;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        .privacy-btn:hover {
+            background-color: #f0f0f0;
+        }
+
+        .privacy-btn.accept {
+            background-color: #000;
+            color: #fff;
+        }
+
+        .privacy-btn.accept:hover {
+            background-color: #333;
+        }
+
+        /* Auth Notice Section */
+        .auth-notice {
+            background: linear-gradient(135deg, rgba(255, 140, 0, 0.1), rgba(255, 87, 34, 0.1));
+            border-top: 2px solid rgba(255, 140, 0, 0.3);
+            border-bottom: 2px solid rgba(255, 140, 0, 0.3);
+            padding: 60px 40px;
+            text-align: center;
+            margin: 40px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .auth-notice::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at top left, rgba(255, 140, 0, 0.05), transparent),
+                        radial-gradient(circle at bottom right, rgba(255, 87, 34, 0.05), transparent);
+            pointer-events: none;
+        }
+
+        .auth-notice-content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .auth-notice-icon {
+            font-size: 48px;
+            color: #ff8c00;
+            margin-bottom: 20px;
+            display: inline-block;
+            animation: lockPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes lockPulse {
+            0%, 100% {
+                transform: scale(1);
+                color: #ff8c00;
+            }
+            50% {
+                transform: scale(1.1);
+                color: #ff7700;
+            }
+        }
+
+        .auth-notice h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .auth-notice p {
+            font-size: 16px;
+            color: #ccc;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .auth-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .auth-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 15px 35px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-size: 14px;
+        }
+
+        .signin-btn {
+            background: linear-gradient(135deg, #ff8c00, #ff7700);
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+        }
+
+        .signin-btn:hover {
+            background: linear-gradient(135deg, #ff7700, #ff6600);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 140, 0, 0.4);
+        }
+
+        .signup-btn {
+            background: transparent;
+            color: #ff8c00;
+            border: 2px solid #ff8c00;
+            box-shadow: 0 0 20px rgba(255, 140, 0, 0);
+            transition: all 0.3s ease;
+        }
+
+        .signup-btn:hover {
+            background: rgba(255, 140, 0, 0.1);
+            border-color: #ff7700;
+            color: #ff7700;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 140, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            header, .hero, .product-cards, .video-section, .newsletter, footer {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+
+            .product-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            nav {
+                display: none;
+            }
+        }

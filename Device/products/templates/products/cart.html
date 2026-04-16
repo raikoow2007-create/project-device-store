@@ -1,0 +1,402 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board-X Mini Pro Mechanical Gaming Mouse</title>
+      <link rel="stylesheet" href="{% static 'vendor/css/cart.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="cart-close" id="closeCart">×</button>
+        </div>
+
+        <div id="cartItemsContainer">
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <strong id="cartTotal">$0.00 USD</strong>
+            </div>
+
+            <button class="cart-btn white">VIEW MY CART</button>
+            <button class="cart-btn yellow">CHECK OUT</button>
+            <button class="cart-btn paypal">PayPal</button>
+        </div>
+    </div>
+
+    <div class="top-banner">
+        Join <span style="color: #ff9800; font-weight: bold;">PERIPRO</span> Discord community!
+        <a href="#">JOIN NOW</a>
+    </div>
+
+    <header>    
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <span>PERIPRO</span>
+        </div>
+        <nav>
+            <a href="{% url 'index' %}" >HOME</a>
+            <a href="{% url 'detail'%}">CATEGORIES</a>
+            <a href="{% url 'software' %}">SOFTWARE</a>
+            <a href="{% url 'products' %}" class="products-link">
+                PRODUCTS
+                <span class="new-badge">NEW</span>
+            </a>
+            <a href="{% url 'privacy' %}">PRIVACY</a>
+        </nav>
+        <div class="header-icons">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="{% url 'User:profile' %}"><i class="fas fa-user"></i></a>
+            <a href="{% url 'aboutus' %}"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+    </header>
+
+    <main class="product-page">
+        <div class="breadcrumb">Home &gt; Beast X Mini Pro Magnesium Gaming Mouse</div>
+
+        <section class="product">
+            <div class="product-media">
+            <img src="https://www.wlmouse.com/cdn/shop/files/beastxmini.jpg?crop=center&height=1512&v=1755482767&width=1512" alt="Beast X Mini Pro">
+            </div>
+
+            <div class="product-details">
+            <h1>Beast X Mini Pro Magnesium Gaming Mouse</h1>
+
+            <div class="price-row">
+                <span class="price">$145</span>
+                <span class="price-old">$149</span>
+            </div>
+
+            <div class="paypal-row">
+                <img src="https://www.paypalobjects.com/webstatic/mktg/logo/pp_cc_mark_37x23.jpg">
+                Pay in 4 interest-free payments of $36.25.
+                <a href="#">Learn more</a>
+            </div>
+
+            <div class="option">
+                <span class="label" id="colorLabel">Color: Silver</span>
+
+                <div class="colors">
+                    <button class="color-thumb active" data-color="Silver">
+                        <img src="https://www.wlmouse.com/cdn/shop/files/mini_b05cfc1c-d4e0-4287-b7be-0458548be2b5.jpg?format=pjpg&v=1755482767&width=2000" alt="Silver">
+                    </button>
+
+                    <button class="color-thumb" data-color="Black">
+                        <img src="https://www.wlmouse.com/cdn/shop/files/mini_e2b533b4-cde9-4c48-9a73-384b98d6b856.jpg?format=pjpg&v=1755482767&width=2000" alt="Black">
+                    </button>
+
+                    <button class="color-thumb" data-color="Purple">
+                        <img src="https://www.wlmouse.com/cdn/shop/files/mini_4c48fb4d-27e9-431a-8ab0-b526fdff4c0c.jpg?format=pjpg&v=1755482767&width=2000" alt="Purple">
+                    </button>
+
+                    <button class="color-thumb" data-color="White">
+                        <img src="https://www.wlmouse.com/cdn/shop/files/mini_aa80b9af-1f3f-4888-b4ab-3a0308df574f.jpg?format=pjpg&v=1755482767&width=2000" alt="White">
+                    </button>
+
+                    <button class="color-thumb" data-color="Red">
+                        <img src="https://www.wlmouse.com/cdn/shop/files/MINI-RED.jpg?format=pjpg&v=1755482767&width=2000" alt="Red">
+                    </button>
+                </div>
+            </div>
+
+            
+            <div class="option">
+                <span class="label">Switches</span>
+                <div class="pills">
+                <button class="pill active">OMRON Opticals</button>
+                <button class="pill">TTC Nihil Transparent Black Dot</button>
+                </div>
+            </div>
+
+            <div class="option">
+                <span class="label">Side style</span>
+                <div class="pills">
+                <button class="pill active">Side Slits</button>
+                <button class="pill">Solid Sides</button>
+                </div>
+            </div>
+
+            <div class="actions">
+                <div class="qty">
+                <button onclick="decreaseQty()">-</button>
+                <span id="qtyDisplay">1</span>
+                <button onclick="increaseQty()">+</button>
+                </div>
+
+                <button class="btn cart" onclick="addToCart()">ADD TO CART</button>
+                <button class="btn paypal">
+                <img src="https://www.paypalobjects.com/webstatic/mktg/logo/pp_cc_mark_37x23.jpg">
+                Pay with PayPal
+                </button>
+            </div>
+            </div>
+        </section>
+    </main>
+
+<footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <div class="logo-icon">P</div>
+                    <div class="logo-text">PERIPRO</div>
+                </div>
+                <div class="footer-contact">
+                    <p><strong>Support</strong></p>
+                    <p><i class="fas fa-envelope"></i> support@PeriPro.com</p>
+                    <p><i class="fas fa-envelope"></i> service@PeriPro.com</p>
+                    <p style="margin-top: 20px;"><strong>Media</strong></p>
+                    <p><i class="fas fa-envelope"></i> pr@wimouse.com</p>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree with the <a href="#">Terms & conditions</a></label>
+                </div>
+                <div class="social-icons">
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-discord"></i>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>PRODUCT</h3>
+                <ul>
+                    <li><a href="#">Beast Miao</a></li>
+                    <li><a href="#">STRIDER</a></li>
+                    <li><a href="#">VINO</a></li>
+                    <li><a href="#">Sword X</a></li>
+                    <li><a href="#">Beast X Mini Pro</a></li>
+                    <li><a href="#">Beast X Pro</a></li>
+                    <li><a href="#">Beast X Max</a></li>
+                    <li><a href="#">Mousepad</a></li>
+                    <li><a href="#">Keyboard</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>SUPPORT</h3>
+                <ul>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Affiliate</a></li>
+                    <li><a href="#">Download</a></li>
+                    <li><a href="#">Reseller</a></li>
+                    <li><a href="#">Become B2B</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>POLICY</h3>
+                <ul>
+                    <li><a href="#">Warranty</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            PERIPRO Tech, All Rights Reserved
+        </div>
+    </footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+        const cartDrawer = document.getElementById('cartDrawer');
+        const cartOverlay = document.getElementById('cartOverlay');
+        const closeCart = document.getElementById('closeCart');
+        const addToCartBtn = document.querySelector('.btn.cart');
+
+        if (!cartDrawer || !cartOverlay || !addToCartBtn || !closeCart) {
+            console.error('Cart elements not found');
+            return;
+        }
+
+        function openCart() {
+            cartDrawer.classList.add('active');
+            cartOverlay.classList.add('active');
+        }
+
+        function closeCartFn() {
+            cartDrawer.classList.remove('active');
+            cartOverlay.classList.remove('active');
+        }
+
+        addToCartBtn.addEventListener('click', openCart);
+        closeCart.addEventListener('click', closeCartFn);
+        cartOverlay.addEventListener('click', closeCartFn);
+    });
+</script>
+<script>
+        document.querySelectorAll('.pills').forEach(group => {
+        group.addEventListener('click', e => {
+            if (!e.target.classList.contains('pill')) return;
+            group.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+            e.target.classList.add('active');
+        });
+        });
+
+        document.querySelectorAll('.colors').forEach(group => {
+        group.addEventListener('click', e => {
+        const btn = e.target.closest('.color-thumb');
+        if (!btn) return;
+        group.querySelectorAll('.color-thumb')
+             .forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('colorLabel').textContent =
+            'Color: ' + btn.dataset.color;
+            });
+        });
+
+        const qtyEl = document.querySelector('.qty span');
+        document.querySelector('.qty').addEventListener('click', e => {
+        let qty = +qtyEl.textContent;
+        if (e.target.textContent === '+' ) qty++;
+        if (e.target.textContent === '-' && qty > 1) qty--;
+        qtyEl.textContent = qty;
+        });
+</script>
+
+<script>
+    let currentProductId = null;
+    let currentQty = 1;
+    let cart = [];
+
+    function loadCart() {
+        const savedCart = localStorage.getItem('cart');
+        if (savedCart) {
+            cart = JSON.parse(savedCart);
+        }
+        updateCartDisplay();
+    }
+
+    function saveCart() {
+        localStorage.setItem('cart', JSON.stringify(cart));
+        updateCartDisplay();
+    }
+
+    function updateCartDisplay() {
+        const container = document.getElementById('cartItemsContainer');
+        container.innerHTML = '';
+        
+        if (cart.length === 0) {
+            container.innerHTML = '<p style="padding: 20px; text-align: center;">Корзина пуста</p>';
+        } else {
+            cart.forEach((item, index) => {
+                const itemEl = document.createElement('div');
+                itemEl.className = 'cart-item';
+                itemEl.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}">
+                    <div class="cart-info">
+                        <strong>${item.name}</strong>
+                        <p>Количество: ${item.qty}</p>
+                        <span class="cart-price">$${(item.price * item.qty).toFixed(2)}</span>
+                    </div>
+                    <button onclick="removeFromCart(${index})" style="background: none; border: none; color: #ff6b35; cursor: pointer; padding: 10px;">×</button>
+                `;
+                container.appendChild(itemEl);
+            });
+        }
+        
+        const total = cart.reduce((sum, item) => sum + (parseFloat(item.price) * item.qty), 0);
+        document.getElementById('cartTotal').textContent = '$' + total.toFixed(2) + ' USD';
+    }
+
+    function removeFromCart(index) {
+        cart.splice(index, 1);
+        saveCart();
+    }
+
+    function addToCart() {
+        if (!currentProductId) return;
+        
+        const productName = document.querySelector('h1').textContent;
+        const productPrice = document.querySelector('.price').textContent.replace('$', '');
+        const productImage = document.querySelector('.product-media img').src;
+        
+        const existingItem = cart.find(item => item.id === currentProductId);
+        
+        if (existingItem) {
+            existingItem.qty += currentQty;
+        } else {
+            cart.push({
+                id: currentProductId,
+                name: productName,
+                price: productPrice,
+                image: productImage,
+                qty: currentQty
+            });
+        }
+        
+        saveCart();
+        openCart();
+        alert(`${productName} добавлен в корзину!`);
+        currentQty = 1;
+        document.getElementById('qtyDisplay').textContent = '1';
+    }
+
+    function increaseQty() {
+        currentQty++;
+        document.getElementById('qtyDisplay').textContent = currentQty;
+    }
+
+    function decreaseQty() {
+        if (currentQty > 1) {
+            currentQty--;
+            document.getElementById('qtyDisplay').textContent = currentQty;
+        }
+    }
+
+    function openCart() {
+        document.getElementById('cartDrawer').classList.add('active');
+        document.getElementById('cartOverlay').classList.add('active');
+    }
+
+    function closeCart() {
+        document.getElementById('cartDrawer').classList.remove('active');
+        document.getElementById('cartOverlay').classList.remove('active');
+    }
+
+    function loadProductData(productId) {
+        fetch(`/api/product/${productId}/`)
+            .then(response => response.json())
+            .then(data => {
+                currentProductId = productId;
+                currentQty = 1;
+                document.querySelector('.product-media img').src = data.image;
+                document.querySelector('h1').textContent = data.name;
+                document.querySelector('.price').textContent = '$' + data.price;
+                document.querySelector('.breadcrumb').textContent = 'Home > ' + data.name;
+                document.querySelector('title').textContent = data.name;
+                document.getElementById('qtyDisplay').textContent = '1';
+            })
+            .catch(error => console.error('Error:', error));
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+        loadCart();
+        
+        const params = new URLSearchParams(window.location.search);
+        const productId = params.get('product_id');
+        if (productId) {
+            loadProductData(productId);
+        }
+
+        const closeBtn = document.getElementById('closeCart');
+        const overlay = document.getElementById('cartOverlay');
+        if (closeBtn) closeBtn.addEventListener('click', closeCart);
+        if (overlay) overlay.addEventListener('click', closeCart);
+    });
+</script>
+</body>
+</html>

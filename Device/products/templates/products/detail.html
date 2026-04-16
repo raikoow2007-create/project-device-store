@@ -1,0 +1,213 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERIPRO - Gaming Peripherals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'vendor/css/detail.css' %}">
+</head>
+<body>
+    <div class="top-banner">
+        Join <span style="color: #ff9800; font-weight: bold;">PERIPRO</span> Discord community!
+        <a href="#">JOIN NOW</a>
+    </div>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <span>PERIPRO</span>
+        </div>
+        <nav>
+            <a href="{% url 'index' %}" >HOME</a>
+            <a href="{% url 'detail'%}" class="active">CATEGORIES</a>
+            <a href="{% url 'software' %}">SOFTWARE</a>
+            <a href="{% url 'products' %}" class="products-link">
+                PRODUCTS
+                <span class="new-badge">NEW</span>
+            </a>
+            <a href="{% url 'privacy' %}">PRIVACY</a>
+        </nav>
+        <div class="header-icons">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="{% url 'User:profile' %}"><i class="fas fa-user"></i></a>
+            <a href="{% url 'aboutus' %}"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="category-nav">
+            {% for cat in categories %}
+                <a href="{% url 'products_by_category' cat.id %}">
+                    <div class="category-card">
+                        {% if cat.name == 'Mechanical Keyboards' %}
+                            <img src="https://cidootech.com/cdn/shop/files/readykeyboards.jpg?v=1697571822&width=533" alt="{{ cat.name }}">
+                        {% elif cat.name == 'Switches' %}
+                            <img src="https://cidootech.com/cdn/shop/files/keyboardswitches.jpg?v=1697572023&width=533" alt="{{ cat.name }}">
+                        {% elif cat.name == 'Mice' %}
+                            <img src="https://i.pinimg.com/736x/a3/66/d5/a366d55099339a649928df110d01a605.jpg" alt="{{ cat.name }}">
+                        {% elif cat.name == 'Accessories' %}
+                            <img src="https://cidootech.com/cdn/shop/files/accessories.jpg?v=1697572056&width=533" alt="{{ cat.name }}">
+                        {% elif cat.name == 'DIY Kits' %}
+                            <img src="https://cidootech.com/cdn/shop/files/diykits.jpg?v=1697571766&width=533" alt="{{ cat.name }}">
+                        {% elif cat.name == 'Mousepad' %}
+                            <img src="https://artisan-jp.com/global/media/catalog/product/cache/9ce247f5b7cea781e49168a1cf12e7ed/h/y/hyo-b-corner.jpg" alt="{{ cat.name }}">
+                        {% else %}
+                            <img src="https://cidootech.com/cdn/shop/files/readykeyboards.jpg?v=1697571822&width=533" alt="{{ cat.name }}">
+                        {% endif %}
+                        <span>{{ cat.name }}</span>
+                    </div>
+                </a>
+            {% empty %}
+                <p>No categories available.</p>
+            {% endfor %}
+        </div>
+
+        <div class="combined-container">
+            <div class="product-list">
+                <h3>Mouse</h3>
+                <ul>
+                    <li>WLMOUSE X THE SWORDS</li>
+                    <li>WLMOUSE BEAST MINI PRO</li>
+                    <li>WLMOUSE BEAST X MAX</li>
+                    <li>ATTACK SHARK R5 ULTRA</li>
+                    <li>LAMZU MAYA X</li>
+                    <li>YING FORGED CARBON</li>
+                    <li>PRO X SUPERLIGHT 2</li>
+                    <li>PRO X SUPERLIGHT 2 DEX</li>
+                </ul>
+            </div>
+
+            <div class="product-list">
+                <h3>Mousepad</h3>
+                <ul>
+                    <li>WL JUMI 7UB MOUSEPAD</li>
+                    <li>WL MEOW 喵 MOUSEPAD</li>
+                    <li>ARTISAN NINJA FX ZERO</li>
+                    <li>WL WUWB 霧襲 MOUSEPAD</li>
+                </ul>
+                <h3 style="margin-top: 30px;">Mouse Skates</h3>
+                <ul>
+                    <li>BEAST X MINI PTFE SKATES</li>
+                    <li>BEAST X MAX PTFE SKATES</li>
+                    <li>ATTACK SHARK R5 ULTRA SKATES</li>
+                </ul>
+            </div>
+
+            <div class="product-image">
+                <img src="https://www.wlmouse.com/cdn/shop/files/banner-miao.jpg?v=1757733413&width=329" alt="Gaming Peripherals">
+            </div>
+             <div class="product-image2">
+                <img src="https://www.wlmouse.com/cdn/shop/files/c-huan63.jpg?v=1762824814&width=329" alt="Gaming Peripherals">
+            </div>
+            
+        </div>
+
+        </div>
+
+        <div class="beast-section">
+            <div class="beast-card card-mini">
+                <img src="https://www.wlmouse.com/cdn/shop/files/new-beast-x.jpg?v=1737339410&width=1020" alt="">
+                <h2>Beast X<br>Mini Pro</h2>
+            </div>
+            <div class="beast-card card-side">
+                 <img src="https://www.wlmouse.com/cdn/shop/files/wlmouse-beast-x-pro-7.jpg?v=1738913766&width=1260" alt="">
+            </div>
+            <div class="beast-card card-max">
+                <img src="https://www.wlmouse.com/cdn/shop/files/web-9.jpg?v=1734162094&width=1020" alt="">
+                <h2>Beast X<br>Max</h2>
+            </div>
+            <div class="beast-card card-pro">
+                <img src="https://www.wlmouse.com/cdn/shop/files/wlmouse-beast-x-pro-6.jpg?v=1738913743&width=1536">
+                <h2>Beast X<br>Pro</h2>
+            </div>
+        </div>
+        </div>
+        <div class="container">
+        <div class="discord-section">
+            <div class="discord-content">
+                <h2>Join Our Discord<br>Server</h2>
+                <p>Announcements | New-and-restocks | GIVEAWAY | MORE!</p>
+                <button class="join-btn">JOIN SERVER</button>
+            </div>
+        </div>
+
+        <div class="email-section">
+            <h2>Do you want to be among the first to know<br>about sale time?</h2>
+            <form class="email-form">
+                <input type="email" placeholder="Enter Your Email Here">
+                <button type="submit" class="subscribe-btn">SUBSCRIBE</button>
+            </form>
+        </div>
+    </div>
+
+<footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <div class="logo-icon">P</div>
+                    <div class="logo-text">PERIPRO</div>
+                </div>
+                <div class="footer-contact">
+                    <p><strong>Support</strong></p>
+                    <p><i class="fas fa-envelope"></i> support@PeriPro.com</p>
+                    <p><i class="fas fa-envelope"></i> service@PeriPro.com</p>
+                    <p style="margin-top: 20px;"><strong>Media</strong></p>
+                    <p><i class="fas fa-envelope"></i> pr@wimouse.com</p>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree with the <a href="#">Terms & conditions</a></label>
+                </div>
+                <div class="social-icons">
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-discord"></i>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>PRODUCT</h3>
+                <ul>
+                    <li><a href="#">Beast Miao</a></li>
+                    <li><a href="#">STRIDER</a></li>
+                    <li><a href="#">VINO</a></li>
+                    <li><a href="#">Sword X</a></li>
+                    <li><a href="#">Beast X Mini Pro</a></li>
+                    <li><a href="#">Beast X Pro</a></li>
+                    <li><a href="#">Beast X Max</a></li>
+                    <li><a href="#">Mousepad</a></li>
+                    <li><a href="#">Keyboard</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>SUPPORT</h3>
+                <ul>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Affiliate</a></li>
+                    <li><a href="#">Download</a></li>
+                    <li><a href="#">Reseller</a></li>
+                    <li><a href="#">Become B2B</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>POLICY</h3>
+                <ul>
+                    <li><a href="#">Warranty</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            PERIPRO Tech, All Rights Reserved
+        </div>
+    </footer>
+</body>
+</html>

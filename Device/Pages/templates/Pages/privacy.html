@@ -1,0 +1,218 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warranty - PERIPRO</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'vendor/css/privacy.css' %}">
+</head>
+<body>
+    <div class="top-banner">
+        Join <span class="highlight">PERIPRO</span> Discord community! 
+        <a href="#">JOIN NOW</a>
+    </div>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <span>PERIPRO</span>
+        </div>
+        <nav>
+            <a href="{% url 'index' %}">HOME</a>
+            <a href="{% url 'detail' %}">CATEGORIES</a>
+            <a href="{% url 'software' %}">SOFTWARE</a>
+            <a href="{% url 'products' %}" class="products-link">
+                PRODUCTS
+                <span class="new-badge">NEW</span>
+            </a>
+            <a href="{% url 'privacy' %}"class="active">PRIVACY</a>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="{% url 'User:profile' %}"><i class="fas fa-user"></i></a>
+            <a href="{% url 'aboutus' %}"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Warranty</h1>
+
+        <div class="section">
+            <h2>Limited Warranty Statement</h2>
+            <p class="update-date">Last Updated: August 10, 2025</p>
+            <p>
+                WIMOUSE is committed to providing high-quality mice to our customers. This Limited Warranty Statement outlines 
+                our warranty terms and conditions. Warranty service is only provided to the original end-user customers only.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Warranty Coverage</h2>
+            <p>
+                <span class="highlight">WIMOUSE</span> mice are covered by a <span class="highlight">3-year limited warranty</span> starting from the date of delivery.
+            </p>
+            <p>
+                This warranty <span class="highlight">only covers functional defects</span> caused by manufacturing or material issues.
+            </p>
+            <p>
+                <span class="highlight">Cosmetic issues</span> (e.g., scratches, paints wear, minor discolorations) are <span class="highlight">not covered</span>.
+            </p>
+            <p>
+                To ensure proper analysis, please keep your <span class="highlight">order number</span> or <span class="highlight">purchase confirmation</span>, <span class="highlight">proof of purchase</span>.
+            </p>
+            <p>
+                All warranty claims must be submitted via email to <a href="mailto:support@peripro.com" class="email-link">support@peripro.com</a>
+            </p>
+            <p>Please include the following:</p>
+            <ul class="warranty-list">
+                <li>Your order number</li>
+                <li>A brief description of the issue</li>
+                <li>Photos or videos showing evidence of the issue</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Refund Policy</h2>
+            
+            <h3>Non-Condition Returns</h3>
+            <p>
+                We offer a <span class="highlight">7-day return policy</span>. You have <span class="highlight">7 days</span> to return an item from the date you received it. (worldwide: 
+                15 days return policy applies for orders placed through https://peripro.com that are delivered to addresses within the US, 
+                Canada, Australia, or the UK. Please visit our <a href="#" class="email-link">Returns and Refunds Policy</a> for details.)
+            </p>
+            <p>
+                To be eligible for a return, your item must be unused and in the same condition that you received it. Additionally, it must be 
+                in its original packaging. You also need a receipt or proof of purchase. We cannot accept returns that are not properly 
+                packaged or show signs of use. Items purchased on sale are final sale and are not eligible for returns. Returns are only 
+                responsible for paying the shipping costs for returning your item. Shipping and customs fees are non-refundable. Once 
+                we have received your return and it has been inspected, we will send you an email to notify you.
+            </p>
+
+            <h3>Refunds (if applicable)</h3>
+            <p>We may issue refunds for items returned for the following reasons:</p>
+            <ul class="warranty-list">
+                <li>Items received according to our return policy upon return.</li>
+                <li>Damaged or defective items.</li>
+                <li>Other valid reasons.</li>
+            </ul>
+            <p>
+                If you paid by credit card, once you typically take up <span class="highlight">7-10 working days</span> to process, although this exact time 
+                depends on your credit card issuer, customer's return. If your refund has not been processed after 10 working days, if you 
+                have not received your refund after 10 working days, please check with your credit card company or bank, as it may take 
+                some time for your refund to be officially posted.
+            </p>
+            <p>
+                Please note that the refunded amount may differ slightly from your original payment in your national currency 
+                due to fluctuating currency exchange rates. WIMOUSE is not liable for currency exchange rate differences.
+            </p>
+            <p>
+                Your bank may deduct transaction fees for fully or partially cancelled or refunded orders. WIMOUSE is not 
+                liable for any transaction fees incurred.
+            </p>
+
+            <div class="return-steps">
+                <h3>How to Return</h3>
+                <p>To return your product, you should mail your product to the address listed below:</p>
+                <div class="info-box">
+                    <p>
+                        <strong>Unboxed.live:</strong> Marketplace is a platform to buy and sell from us or contact you 
+                        directly. In this case, the seller themselves will organize the return shipment.
+                    </p>
+                </div>
+                <p>
+                    Note: If you did not receive your order or it was lost in transit or returned, please contact us immediately 
+                    through <a href="mailto:support@peripro.com" class="email-link">support@peripro.com</a> to initiate a 
+                    refund or replacement.
+                </p>
+                <p>
+                    When an order is being returned, you must send the customer confirmation and tracking details. 
+                    You will also have to send the item from <a href="#" class="email-link">authorized resellers</a> for more options.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-section">
+            <h2>Have a Question?Look here</h2>
+            <div class="search-box">
+                <input type="text" placeholder="Quick match search">
+            </div>
+            <div class="faq-tabs">
+                <button class="faq-tab">SHOPPING</button>
+                <button class="faq-tab">How can I order?</button>
+                <button class="faq-tab">RETURNS</button>
+                <button class="faq-tab">SUPPORT</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <div class="logo-icon">P</div>
+                    <div class="logo-text">PERIPRO</div>
+                </div>
+                <div class="footer-contact">
+                    <p><strong>Support</strong></p>
+                    <p><i class="fas fa-envelope"></i> support@PeriPro.com</p>
+                    <p><i class="fas fa-envelope"></i> service@PeriPro.com</p>
+                    <p style="margin-top: 20px;"><strong>Media</strong></p>
+                    <p><i class="fas fa-envelope"></i> pr@wimouse.com</p>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree with the <a href="#">Terms & conditions</a></label>
+                </div>
+                <div class="social-icons">
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-discord"></i>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>PRODUCT</h3>
+                <ul>
+                    <li><a href="#">Beast Miao</a></li>
+                    <li><a href="#">STRIDER</a></li>
+                    <li><a href="#">VINO</a></li>
+                    <li><a href="#">Sword X</a></li>
+                    <li><a href="#">Beast X Mini Pro</a></li>
+                    <li><a href="#">Beast X Pro</a></li>
+                    <li><a href="#">Beast X Max</a></li>
+                    <li><a href="#">Mousepad</a></li>
+                    <li><a href="#">Keyboard</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>SUPPORT</h3>
+                <ul>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Affiliate</a></li>
+                    <li><a href="#">Download</a></li>
+                    <li><a href="#">Reseller</a></li>
+                    <li><a href="#">Become B2B</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>POLICY</h3>
+                <ul>
+                    <li><a href="#">Warranty</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            PERIPRO Tech, All Rights Reserved
+        </div>
+    </footer>
+</body>
+</html>

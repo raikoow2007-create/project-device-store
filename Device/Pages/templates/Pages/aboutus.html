@@ -1,0 +1,189 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - PERIPRO</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="{% static 'vendor/css/aboutus.css' %}">
+</head>
+<body>
+    <div class="top-banner">
+         Join <span style="color: #ff9800; font-weight: bold;">PERIPRO</span> Discord community!
+        <a href="#">JOIN NOW</a>
+    </div>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <span>PERIPRO</span>
+        </div>
+        <nav>
+            <a href="{% url 'index' %}">HOME</a>
+            <a href="{% url 'detail' %}">CATEGORIES</a>
+            <a href="{% url 'software' %}">SOFTWARE</a>
+            <a href="{% url 'products' %}" class="products-link">
+                PRODUCTS
+                <span class="new-badge">NEW</span>
+            </a>
+            <a href="{% url 'privacy' %}">PRIVACY</a>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="{% url 'User:profile'%}"><i class="fas fa-user"></i></a>
+            <a href="{% url 'aboutus' %}"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+    </header>
+
+    <div class="breadcrumb">
+        <a href="#">Home</a> > About Us
+    </div>
+
+    <div class="container">
+        <div class="about-header">
+            <h1>ABOUT US</h1>
+            <p class="about-intro">
+                PI PERIPRO is a new name on the<br>
+                market of computer equipment<br>
+                and components for it!
+            </p>
+        </div>
+
+        <div class="about-content">
+            <p>
+                PI PERIPRO, founded in 2013, offers the best prices and a constantly expanding selection thanks to constant market monitoring. We strive to stock the most popular and highest-quality computer products.
+            </p>
+            <p>
+                Over the years, we've earned the trust of both large companies and everyday computer users. We've established ourselves as a reliable and honest supplier of computers and their components. Thanks to this, our young and dynamic team of professionals continues to move forward with greater success and increased motivation!
+            </p>
+        </div>
+
+        <div class="customer-section">
+            <h2>We are customer-oriented</h2>
+            <p>
+                We offer affordable computers, components, and everything related to them. Based on your preferences and needs, our specialists will select any configuration for your computer. If you plan to build your own computer, our staff will also provide valuable recommendations on suitable accessories, depending on your intended use.
+            </p>
+            <p>
+                Our sales method is not remote, as you have the opportunity to examine the product in person before purchasing it, when choosing it, and when concluding the purchase agreement in the store's sales area.
+            </p>
+        </div>
+
+        <div class="slogan-section">
+            <h3>Our slogan:</h3>
+            <h2>NOT A BRAND, BUT QUALITY!</h2>
+        </div>
+
+        <div class="faq-section">
+            <div class="faq-header">
+                <h2>Have a Question?Look here</h2>
+                <div class="search-box">
+                    <input type="text" placeholder="Quick match search">
+                </div>
+            </div>
+
+            <div class="faq-content">
+                <div class="faq-sidebar">
+                    <button class="faq-tab active">SHOPPING</button>
+                    <button class="faq-tab">SHIPPING</button>
+                    <button class="faq-tab">RETURNS</button>
+                    <button class="faq-tab">SUPPORT</button>
+                </div>
+
+                <div class="faq-main">
+                    <div class="faq-item">
+                        <h3>How can I order?</h3>
+                        <p>You can purchase directly through our websites:</p>
+                        <ul>
+                            <li><strong>International Site:</strong> <a href="#">peripro.com</a> for orders dispatched from our production facility.</li>
+                            <li><strong>European Site:</strong> <a href="#">peripro.eu</a> managed by Maxgaming in Sweden, for orders within Europe.</li>
+                        </ul>
+                        <p>
+                            Make sure to provide your email at checkout to receive order confirmation and shipping details. 
+                            You can also check out at <a href="#">authorized resellers</a> for more options.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <div class="logo-icon">PI</div>
+                    <div class="logo-text">PERIPRO</div>
+                </div>
+                <div class="footer-contact">
+                    <p><strong>Support</strong></p>
+                    <p><i class="fas fa-envelope"></i> support@PeriPro.com</p>
+                    <p><i class="fas fa-envelope"></i> service@PeriPro.com</p>
+                    <p style="margin-top: 20px;"><strong>Media</strong></p>
+                    <p><i class="fas fa-envelope"></i> pr@wimouse.com</p>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree with the <a href="#">Terms & conditions</a></label>
+                </div>
+                <div class="social-icons">
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-discord"></i>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>PRODUCT</h3>
+                <ul>
+                    <li><a href="#">Beast Miao</a></li>
+                    <li><a href="#">STRIDER</a></li>
+                    <li><a href="#">VINO</a></li>
+                    <li><a href="#">Sword X</a></li>
+                    <li><a href="#">Beast X Mini Pro</a></li>
+                    <li><a href="#">Beast X Pro</a></li>
+                    <li><a href="#">Beast X Max</a></li>
+                    <li><a href="#">Mousepad</a></li>
+                    <li><a href="#">Keyboard</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>SUPPORT</h3>
+                <ul>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Affiliate</a></li>
+                    <li><a href="#">Download</a></li>
+                    <li><a href="#">Reseller</a></li>
+                    <li><a href="#">Become B2B</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>POLICY</h3>
+                <ul>
+                    <li><a href="#">Warranty</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            PERIPRO Tech, All Rights Reserved
+        </div>
+    </footer>
+
+    <script>
+        const tabs = document.querySelectorAll('.faq-tab');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                tabs.forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

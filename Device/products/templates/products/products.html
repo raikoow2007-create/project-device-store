@@ -1,0 +1,169 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERIPRO - All Products</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="{% static 'vendor/css/products.css' %}">
+</head>
+<body>
+    <div class="top-banner">
+        Join <span style="color: #ff9800; font-weight: bold;">PERIPRO</span> Discord community!
+        <a href="#">JOIN NOW</a>
+    </div>
+
+    <header>    
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <span>PERIPRO</span>
+        </div>
+        <nav>
+            <a href="{% url 'index' %}" >HOME</a>
+            <a href="{% url 'detail'%}">CATEGORIES</a>
+            <a href="{% url 'software' %}">SOFTWARE</a>
+            <a href="{% url 'products' %} " class="products-link">
+                PRODUCTS
+                <span class="new-badge">NEW</span>
+            </a>
+            <a href="{% url 'privacy' %}">PRIVACY</a>
+        </nav>
+        <div class="header-icons">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="{% url 'User:profile' %}"><i class="fas fa-user"></i></a>
+            <a href="{% url 'aboutus' %}"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+    </header>
+
+    <div class="breadcrumb">
+        <a href="#">Home</a>
+        <div class="breadcrumb-controls">
+            <select class="sort-select">
+                <option>Alphabetically, A-Z</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Newest First</option>
+            </select>
+            <span class="product-count">{{ products|length }} products</span>
+            <button id="open-filter" class="filter-btn" aria-haspopup="dialog" aria-controls="filter-modal">
+                <i class="fas fa-filter" aria-hidden="true"></i>
+                Open filters
+            </button>
+        </div>
+        
+    
+        <div class="product-grid">
+            {% for product in products %}
+                <a href="{% url 'cart' %}?product_id={{ product.id }}" class="product-card">
+                    <div class="product-image">
+                        <span class="price-badge">${{ product.price }}</span>
+                        {% if product.image %}
+                            <img src="{{ product.image }}" alt="{{ product.name }}">
+                        {% else %}
+                            <img src="{% static 'vendor/images/products/placeholder.png' %}" alt="{{ product.name }}">
+                        {% endif %}
+                    </div>
+                    <div class="product-info">
+                        <p class="product-name">{{ product.name }}</p>
+                    </div>
+                </a>
+            {% empty %}
+                <p>No products found.</p>
+            {% endfor %}
+        </div>
+    </div>
+
+    <script>
+        (function(){
+            const currentCategory = "{{ current_category|default:'' }}";
+            if (!currentCategory) return;
+            try {
+                const cc = currentCategory.trim().toLowerCase();
+                const cards = document.querySelectorAll('.product-card');
+                let visible = 0;
+                cards.forEach(card => {
+                    const nameEl = card.querySelector('.product-name');
+                    const name = nameEl ? nameEl.textContent.trim().toLowerCase() : '';
+                    if (name.indexOf(cc) === -1) {
+                        card.style.display = 'none';
+                    } else {
+                        visible += 1;
+                    }
+                });
+                const countEl = document.querySelector('.product-count');
+                if (countEl) countEl.textContent = (visible) + ' products';
+            } catch (e) {
+                console.error('category filter error', e);
+            }
+        })();
+    </script>
+    <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">P</div>
+                        <div class="logo-text">PERIPRO</div>
+                    </div>
+                    <div class="footer-contact">
+                        <p><strong>Support</strong></p>
+                        <p><i class="fas fa-envelope"></i> support@PeriPro.com</p>
+                        <p><i class="fas fa-envelope"></i> service@PeriPro.com</p>
+                        <p style="margin-top: 20px;"><strong>Media</strong></p>
+                        <p><i class="fas fa-envelope"></i> pr@wimouse.com</p>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms">
+                        <label for="terms">I agree with the <a href="#">Terms & conditions</a></label>
+                    </div>
+                    <div class="social-icons">
+                        <i class="fab fa-tiktok"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-discord"></i>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>PRODUCT</h3>
+                    <ul>
+                        <li><a href="#">Beast Miao</a></li>
+                        <li><a href="#">STRIDER</a></li>
+                        <li><a href="#">VINO</a></li>
+                        <li><a href="#">Sword X</a></li>
+                        <li><a href="#">Beast X Mini Pro</a></li>
+                        <li><a href="#">Beast X Pro</a></li>
+                        <li><a href="#">Beast X Max</a></li>
+                        <li><a href="#">Mousepad</a></li>
+                        <li><a href="#">Keyboard</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>SUPPORT</h3>
+                    <ul>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Affiliate</a></li>
+                        <li><a href="#">Download</a></li>
+                        <li><a href="#">Reseller</a></li>
+                        <li><a href="#">Become B2B</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>POLICY</h3>
+                    <ul>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                PERIPRO Tech, All Rights Reserved
+            </div>
+        </footer>
+    </body>
+</html>

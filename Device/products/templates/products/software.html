@@ -1,0 +1,190 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERIPRO - Software Downloads</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="{% static 'vendor/css/software.css' %}">
+</head>
+<body>
+    <div class="top-banner">
+        Join <span style="color: #ff9800; font-weight: bold;">PERIPRO</span> Discord community!
+        <a href="#">JOIN NOW</a>
+    </div>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <span>PERIPRO</span>
+        </div>
+        <nav>
+            <a href="{% url 'index' %}" >HOME</a>
+            <a href="{% url 'detail'%}">CATEGORIES</a>
+            <a href="{% url 'software' %}" class="active" >SOFTWARE</a>
+            <a href="{% url 'products' %}" class="products-link">
+                PRODUCTS
+                <span class="new-badge">NEW</span>
+            </a>
+            <a href="{% url 'privacy' %}">PRIVACY</a>
+        </nav>
+        <div class="header-icons">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="{% url 'User:profile' %}"><i class="fas fa-user"></i></a>
+            <a href="{% url 'aboutus' %}"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="hero-cards">
+            <div class="hero-card" style="background-image: url('https://www.wlmouse.com/cdn/shop/files/c-mouse_ea7674a2-358c-45e4-9993-c8351b091a90.jpg?v=1733719467&width=1536');">
+                <h2>Keyboard</h2>
+                <p>YING63</p>
+            </div>
+            <div class="hero-card" style="background-image: url('https://www.wlmouse.com/cdn/shop/files/7.jpg?v=1747029642&width=1536');">
+                <h2>Keyboard -</h2>
+                <p>ATTACK SHARK</p>
+            </div>
+            <div class="hero-card" style="background-image: url('https://www.wlmouse.com/cdn/shop/files/max.png?v=1728969564&width=1536');">
+                <h2>MOUSE</h2>
+                <p></p>
+            </div>
+        </div>
+
+        <div class="firmware-section">
+            <div class="firmware-title">YING 75 FORGED CARBON FIBER KEYBOARD LOCAL UPDATE FILE ( V1.0.2   20250423B.BIN)</div>
+            
+            <div class="firmware-item">
+                <span>• 📁 [2025/05/14]YING 63 FORGED CARBON FIBER KEYBOARD FIRMWARE UPDATE 1.0.05</span>
+                <span class="chevron">›</span>
+            </div>
+            
+            <div class="firmware-item">
+                <span>• [2025/01/02]YING63 FORGED CARBON FIBER KEYBOARD FIRMWARE UPDATE 1.0.04</span>
+                <span class="chevron">›</span>
+            </div>
+        </div>
+
+        <div class="software-section">
+            <div class="section-header">
+            <span class="new-label">NEW</span>
+            <h2>Desktop Software</h2>
+            </div>
+            
+            <div class="software-content">
+            <div class="software-text">
+                <p>The WLMOUSE desktop software allows you to customize all WLMOUSE products, including the Beast Mini, Beast X 8K, FENZ Beast X, Beast X Max, Sword X and Ying. Simply install the software on your computer to easily manage your mouse products.</p>
+                
+                <p class="software-note">Currently, the software is only supported on Windows.</p>
+                
+                <p class="update-date"><strong>Last Updated: 2025-5-30</strong></p>
+                
+                <button class="download-btn">Download</button>
+                
+                <p class="firmware-note">*Make sure to use original cable to update the firmware</p>
+            </div>
+            
+            <div class="software-image">
+                <img src="https://www.wlmouse.com/cdn/shop/files/wlmouse-beast-max-magnesium-alloy-gaming-mouse.png?v=1735377694&width=3000" alt="Desktop Software" style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;">
+            </div>
+            </div>
+        </div>  
+
+        <div class="software-section">
+            <div class="section-header">
+                <span class="new-label">NEW</span>
+                <h2>Desktop Software</h2>
+            </div>
+            
+            <div class="software-content">
+                <div class="software-text">
+                    <p><strong>Applicable to the Beast 4K version.</strong></p>
+                    
+                    <button class="download-btn">Download</button>
+                </div>
+                
+                <div class="software-image">
+                    <img src="https://www.wlmouse.com/cdn/shop/files/banner_1.png?v=1735374377&width=1528" alt="Desktop Software" style="width: 100%; height: auto; border-radius: 12px;">
+                </div>
+            </div>
+        </div>  
+
+        <div class="email-section">
+            <h2>Do you want to be among the first to know<br>about sale time?</h2>
+            <form class="email-form">
+                <input type="email" placeholder="Enter Your Email Here">
+                <button type="submit" class="subscribe-btn">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+<footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <div class="logo-icon">P</div>
+                    <div class="logo-text">PERIPRO</div>
+                </div>
+                <div class="footer-contact">
+                    <p><strong>Support</strong></p>
+                    <p><i class="fas fa-envelope"></i> support@PeriPro.com</p>
+                    <p><i class="fas fa-envelope"></i> service@PeriPro.com</p>
+                    <p style="margin-top: 20px;"><strong>Media</strong></p>
+                    <p><i class="fas fa-envelope"></i> pr@wimouse.com</p>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree with the <a href="#">Terms & conditions</a></label>
+                </div>
+                <div class="social-icons">
+                    <i class="fab fa-tiktok"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-discord"></i>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>PRODUCT</h3>
+                <ul>
+                    <li><a href="#">Beast Miao</a></li>
+                    <li><a href="#">STRIDER</a></li>
+                    <li><a href="#">VINO</a></li>
+                    <li><a href="#">Sword X</a></li>
+                    <li><a href="#">Beast X Mini Pro</a></li>
+                    <li><a href="#">Beast X Pro</a></li>
+                    <li><a href="#">Beast X Max</a></li>
+                    <li><a href="#">Mousepad</a></li>
+                    <li><a href="#">Keyboard</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>SUPPORT</h3>
+                <ul>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Affiliate</a></li>
+                    <li><a href="#">Download</a></li>
+                    <li><a href="#">Reseller</a></li>
+                    <li><a href="#">Become B2B</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>POLICY</h3>
+                <ul>
+                    <li><a href="#">Warranty</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            PERIPRO Tech, All Rights Reserved
+        </div>
+    </footer>
+</body>
+</html>
